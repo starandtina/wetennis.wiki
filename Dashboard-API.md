@@ -57,3 +57,57 @@ Description for Dashboard API.
   ]
 }
 ```
+
+## [Post] `searchParticipant`
+
+### Request
+
+```json
+{
+   "userId": "user id",
+   "searchValue": "user name or phone"
+}
+```
+- **userId**: The user id if user had logged in
+- **searchValue**: The search value, maybe it's user name or phone value
+
+### Response
+
+#### 200 OK
+
+```json
+{
+  "code": 0,
+  "errorMsg": "",
+  "data": [
+    {
+      "id": "id1",
+      "name": "邱锋",
+      "userName": "邱锋",
+      "phone": "15499091102",
+      "age": 10
+    },
+    {
+      "id": "id2",
+      "name": "胡文林",
+      "userName": "胡文林",
+      "phone": "15499091102",
+      "age": 10
+    },
+    {
+      "id": "id3",
+      "name": "黄林",
+      "userName": "黄林",
+      "phone": "15499091102",
+      "age": 10
+    },
+    {
+      "id": "id4",
+      "name": "陈龙",
+      "userName": "陈龙",
+      "phone": "15499091102",
+      "age": 10
+    }
+  ]
+}
+```

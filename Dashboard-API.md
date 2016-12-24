@@ -58,7 +58,7 @@ Description for Dashboard API.
 }
 ```
 
-## [Post] `searchParticipant`
+## [Post] `searchParticipants`
 
 ### Request
 
@@ -82,23 +82,26 @@ Description for Dashboard API.
   "data": [
     {
       "id": "id1",
-      "name": "邱锋",
-      "userName": "邱锋",
+      "name": "邱锋Participant",
+      "userName": "邱锋Participant",
       "phone": "15499091102",
+      "iconUrl": "http://www.baidu.com/favico.ico",
       "age": 10
     },
     {
       "id": "id2",
-      "name": "胡文林",
+      "name": "胡文林Participant",
       "userName": "胡文林",
       "phone": "15499091102",
+      "iconUrl": "http://www.baidu.com/favico.ico",
       "age": 10
     },
     {
       "id": "id3",
-      "name": "黄林",
+      "name": "黄林Participant",
       "userName": "黄林",
       "phone": "15499091102",
+      "iconUrl": "http://www.baidu.com/favico.ico",
       "age": 10
     },
     {
@@ -106,8 +109,22 @@ Description for Dashboard API.
       "name": "陈龙",
       "userName": "陈龙",
       "phone": "15499091102",
+      "iconUrl": "http://www.baidu.com/favico.ico",
       "age": 10
     }
   ]
 }
 ```
+
+## [Post] saveFriends
+
+### Request
+
+```json
+{
+   "selectedParticipants": ["participant id", ...]
+}
+```
+
+### Response
+

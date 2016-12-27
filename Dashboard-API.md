@@ -6,7 +6,7 @@ Description for Dashboard API.
 
 ### Request
 
-```json
+```JSON
 {
    "userId": "user id",
    "searchValue": "user name or phone"
@@ -21,7 +21,7 @@ Description for Dashboard API.
 
 #### 200 OK
 
-```json
+```JSON
 {
   "code": 0,
   "errorMsg": "",
@@ -62,7 +62,7 @@ Description for Dashboard API.
 
 ### Request
 
-```json
+```JSON
 {
    "userId": "user id",
    "searchValue": "user name or phone"
@@ -75,7 +75,7 @@ Description for Dashboard API.
 
 #### 200 OK
 
-```json
+```JSON
 {
   "code": 0,
   "errorMsg": "",
@@ -120,7 +120,7 @@ Description for Dashboard API.
 
 ### Request
 
-```json
+```JSON
 {
    "selectedParticipants": ["participant id", ...]
 }
@@ -128,3 +128,13 @@ Description for Dashboard API.
 
 ### Response
 
+#### 200 OK
+
+```JSON
+{
+  "code": 0,
+  "errorMsg": "",
+  "data": {
+  }
+}
+```

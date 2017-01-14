@@ -112,6 +112,9 @@ Description of AUI Event API.
   "tourAddress": "赛事地点",
   "setType": "五盘",
   "ext2": "4",
+  "matchContent_check": "on",
+  "matchContent": "group",
+  "ext5": "团体赛内容"
   "gameType": "平分决胜制",
   "ext1": "50",
   "ext8": "http//wetennis.cn:8080/Public/Index.html",
@@ -119,6 +122,10 @@ Description of AUI Event API.
   "memsys": "city02"
 }
 ```
+
+- **ex8**: 赛事详情链接URL
+- **ex5**: 团体比赛内容，用英文逗号分隔开，例如：男单,女单,混双
+- **matchContent_check**: 表明是否是团体赛
 
 ### Response
 
